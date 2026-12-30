@@ -1,0 +1,9 @@
+Prueba / Test,Comprobar / Check,Resultado / Result,Notas / Notes
+Banco / Bench,Sin hélice y desarmado / Prop off and disarmed,,
+Arranque / Startup,Alimentación y refrigeración / Power and cooling,,
+UART1,SBUS Fast + AETR + AUX,,
+Vídeo / Video,Imagen estable / Stable picture,,
+UART3,INAV font + HD + 53x20 + live data,,
+CH6,ALT1 + normal + OFF con mando continuo / continuous control,,
+USER1,PINIO1 al reiniciar / PINIO1 at restart,,
+Enlace / Link,Pérdida y recuperación en banco / Bench loss and recovery,,

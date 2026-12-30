@@ -1,0 +1,1 @@
+test_id,firmware,prop,battery,wind,mode_requested,mode_confirmed,CH5_us,CH7_us,CH8_us,CH12_us,throttle_us,motor_output,agl_valid,agl_target_m,agl_min_m,pitch_deg,roll_deg,sink_ms,Wh_km,servo1_cmd_us,servo2_cmd_us,trim_before_us,trim_after_us,anomaly,decision
